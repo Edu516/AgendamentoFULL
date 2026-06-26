@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #19181b;
+  --foreground: #f5f4f5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-catamaran), Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 1440px;
+  min-height: 900px;
+  margin: 0;
+  overflow: auto;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-catamaran), Arial, Helvetica, sans-serif;
+}
+
+button {
+  font: inherit;
+}
